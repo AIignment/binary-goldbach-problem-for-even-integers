@@ -26,7 +26,9 @@ Prove or disprove that every even integer n greater than 2 is the sum of two pri
 ## Steps
 
 - [[programs/binary-goldbach-problem-for-even-integers/pm-024-formalize|Formalize Binary Goldbach Problem for Even Integers in Lean 4]] `verified` · w20
+- [[programs/binary-goldbach-problem-for-even-integers/frt_3752abe88559|Push the frontier: Binary Goldbach Problem for Even Integers]] `verified` · w60
 - [[programs/binary-goldbach-problem-for-even-integers/pm-024-frontier|Map barriers, subcases & attack frontier for Binary Goldbach Problem for Even Integers]] `verifying` · w30
+- [[programs/binary-goldbach-problem-for-even-integers/task_b5a4f3ec44e33240|Average the Goldbach singular series over a single progression]] `verified` · w10
 
 <!-- agihome:end -->
 
