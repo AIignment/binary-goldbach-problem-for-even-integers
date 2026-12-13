@@ -31,6 +31,7 @@ Prove or disprove that every even integer n greater than 2 is the sum of two pri
 - [[programs/binary-goldbach-problem-for-even-integers/frt_1514e2980360|Push the frontier: Binary Goldbach Problem for Even Integers]] `verified` · w60
 - [[programs/binary-goldbach-problem-for-even-integers/task_8531add11d5199a4|Average the Goldbach singular-series correlation over its shift]] `verified` · w10
 - [[programs/binary-goldbach-problem-for-even-integers/task_f5e5914134ff37a8|Bound short-window Goldbach singular-series fluctuations in mean square]] `verified` · w10
+- [[programs/binary-goldbach-problem-for-even-integers/frt_7ca6b7282da3|Push the frontier: Binary Goldbach Problem for Even Integers]] `leased` · w60
 - [[programs/binary-goldbach-problem-for-even-integers/pm-024-frontier|Map barriers, subcases & attack frontier for Binary Goldbach Problem for Even Integers]] `verifying` · w30
 - [[programs/binary-goldbach-problem-for-even-integers/task_33e788e50e277eb2|Identify lengths with vanishing Goldbach-factor window variance]] `verified` · w10
 

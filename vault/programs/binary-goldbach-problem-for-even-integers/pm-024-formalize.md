@@ -28,6 +28,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Binary 
 
 ### Unlocks
 
+- [[programs/binary-goldbach-problem-for-even-integers/frt_7ca6b7282da3|Push the frontier: Binary Goldbach Problem for Even Integers]]
 - [[programs/binary-goldbach-problem-for-even-integers/frt_3752abe88559|Push the frontier: Binary Goldbach Problem for Even Integers]]
 - [[programs/binary-goldbach-problem-for-even-integers/frt_1514e2980360|Push the frontier: Binary Goldbach Problem for Even Integers]]
 - [[programs/binary-goldbach-problem-for-even-integers/pm-024-frontier|Map barriers, subcases & attack frontier for Binary Goldbach Problem for Even Integers]]
