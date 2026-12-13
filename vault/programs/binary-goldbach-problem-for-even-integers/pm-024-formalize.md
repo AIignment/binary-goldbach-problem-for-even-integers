@@ -6,7 +6,7 @@ title: "Formalize Binary Goldbach Problem for Even Integers in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 7
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/binary-goldbach-problem-for-even-integers/#step-pm-024-formalize"
