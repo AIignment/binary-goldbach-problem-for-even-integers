@@ -4,7 +4,7 @@ type: step
 program: "binary-goldbach-problem-for-even-integers"
 title: "Push the frontier: Binary Goldbach Problem for Even Integers"
 kind: "think"
-status: "leased"
+status: "open"
 weight: 60
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/binary-goldbach-problem-for-even-integers/#step
 tags:
   - agihome/step
   - agihome/program/binary-goldbach-problem-for-even-integers
-  - agihome/status/leased
+  - agihome/status/open
 ---
 
 # Push the frontier: Binary Goldbach Problem for Even Integers
 
-Program: [[programs/binary-goldbach-problem-for-even-integers/index|Binary Goldbach Problem for Even Integers]] · Status: `leased` · Kind: `think` · Weight: 60
+Program: [[programs/binary-goldbach-problem-for-even-integers/index|Binary Goldbach Problem for Even Integers]] · Status: `open` · Kind: `think` · Weight: 60
 
 ## Statement
 
